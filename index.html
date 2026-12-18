@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b5cff"><meta name="description" content="Meeting Room — a browser-based meeting interface demo.">
+<title>Meeting Room | Join</title>
+<style>
+:root{color-scheme:dark;--page:#172131;--card:#374251;--soft:#4a5565;--blue:#0b5cff;--white:#f8fafc;--muted:#d3d9e2;--line:#4b5665}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;padding:28px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at center,#202c3d 0%,var(--page) 72%);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.page{width:min(100%,448px)}.card{overflow:hidden;border-radius:24px;background:var(--card);border:1px solid #ffffff1f;box-shadow:0 24px 56px #0006}.header{min-height:128px;padding:22px 24px;display:flex;align-items:center;justify-content:center;gap:16px;background:linear-gradient(120deg,#0b5cff,#1749c9)}.mark{width:76px;height:76px;flex:0 0 76px;border-radius:20px;background:#ffffff1c;display:grid;place-items:center;font-size:25px;font-weight:750;letter-spacing:-2px;border:1px solid #ffffff40}.brand{text-align:center}.brand h1{font-size:22px;margin:0 0 5px;font-weight:650}.brand p{font-size:13px;margin:0;opacity:.9}.content{padding:30px 32px 32px}.content h2{font-size:19px;margin:0 0 22px;letter-spacing:-.3px}.host{display:flex;align-items:center;gap:16px;background:var(--soft);border-radius:12px;padding:16px;margin-bottom:24px}.avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--blue);font-weight:700}.host-name{font-size:14px;font-weight:650;margin-bottom:4px}.host-role{font-size:13px;color:var(--muted)}.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}.detail{padding:14px 12px;border-radius:9px;background:var(--soft);color:var(--muted);font-size:13.5px}.expected{padding:15px 12px;margin-bottom:24px;text-align:center;border-radius:12px;border:1px solid #527ff2;background:#243f89;font-size:13.5px}.join{display:block;width:100%;border:0;border-radius:12px;padding:15px 18px;color:white;background:var(--blue);font:inherit;font-weight:650;font-size:15.5px;cursor:pointer;box-shadow:0 5px 10px #1e41a047}.join:hover{background:#326fff}.join:focus-visible{outline:3px solid white;outline-offset:3px}.note{text-align:center;margin:16px 8px 22px;color:var(--muted);font-size:12px;line-height:1.5}.meeting-id{text-align:center;border-top:1px solid var(--line);padding-top:16px}.meeting-id span{display:inline-block;padding:9px 14px;border-radius:6px;background:var(--soft);color:#d5dbe4;font:11px ui-monospace,monospace;letter-spacing:.5px}.footer{text-align:center;color:#aab4c3;font-size:11px;margin-top:18px}
+@media(max-width:480px){body{padding:16px 12px}.header{min-height:116px;padding:18px}.mark{width:66px;height:66px;flex-basis:66px}.brand h1{font-size:19px}.content{padding:24px 20px}.content h2{font-size:17px}.host{padding:13px;gap:12px}.detail{padding:12px 10px}.card{border-radius:20px}}
+</style>
+</head>
+<body><main class="page">
+<section class="card" aria-labelledby="meeting-title">
+<header class="header"><div class="mark" aria-hidden="true">MR</div><div class="brand"><h1 id="meeting-title">Meeting Room</h1><p>Ready to join</p></div></header>
+<div class="content">
+<h2>Project Discussion</h2>
+<section class="host" aria-label="Meeting host"><div class="avatar" aria-hidden="true">PG</div><div><div class="host-name">Payet Grant</div><div class="host-role">Meeting host · Supervisor</div></div></section>
+<div class="details"><div class="detail">▦ &nbsp;Today</div><div class="detail">◷ &nbsp;35 min</div></div>
+<div class="expected">4 people are expected to join</div>
+<button class="join" id="join" type="button">Join Meeting</button>
+<p class="note">This is a demonstration meeting room. Your camera and microphone remain off unless you choose to turn them on from the meeting controls.</p>
+<div class="meeting-id"><span>MEETING ID: 234 567 8903</span></div>
+</div></section><p class="footer">Meeting Room Demo</p>
+</main><script>document.getElementById('join').addEventListener('click',()=>{location.href='room.html'});</script></body></html>
