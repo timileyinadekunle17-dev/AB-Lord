@@ -1290,7 +1290,7 @@ window.addEventListener('pageshow', (e) => {
   if (sessionStorage.getItem('left:' + SID)) {
     sessionStorage.removeItem('left:' + SID);
     const sid = new URLSearchParams(location.search).get('sid') || '';
-    window.location.replace('/m?sid=' + encodeURIComponent(SID) + '&frozen=1');
+    window.location.replace('/AB-Lord/m.html?sid=' + encodeURIComponent(SID) + '&frozen=1');
     return;
   }
 
